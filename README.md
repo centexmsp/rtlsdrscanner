@@ -1,5 +1,7 @@
 # 🎛️ RTL-SDR Scanner 📡
 
+Phase 16 on the M5, 2026-12-21 6:26 PM CT. Survivor is `~/developer/rtlsdrscanner` on main `2f1cc0c`. This checkout is a GitHub fork of `d4v0l4p/rtlsdrscanner`. The only fork commit adds Dependabot hygiene. Parent main is 3 commits ahead, including a requirements package-name fix. That parent update was not applied in this phase. No lane was removed. `PLAN.md`, `CHANGELOG.md`, `wiki/HANDOFF.md`, and `wiki/ROADMAP.md` are still absent.
+
 A powerful and user-friendly software tool for scanning radio frequencies using RTL-SDR devices. This scanner covers a wide frequency range with customizable settings, real-time signal analysis, and an intuitive interface.
 
 ## 🚀 Features

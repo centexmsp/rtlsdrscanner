@@ -47,6 +47,7 @@ A powerful and user-friendly software tool for scanning radio frequencies using 
 - 2026-12-31 8:50 AM CT: the GitHub-read bullet that named #2 as the latest merged pull is retained history. Latest merged pull is #4 at `5f156837`.
 - 2026-12-31 8:50 AM CT: the Open PRs bullet that called the PLAN.md and README pull the current docs update is retained history. Pulls #3 and #4 merged. This STEP DOCS pull is the current docs update.
 - 2026-12-31 8:50 AM CT: documented scanner run failure is recorded. rtlsdrscanner-W3 is done.
+- 2026-12-31 8:50 AM CT: the earlier fork-divergence line that named 5 commits ahead and 3 commits behind is retained history from before pulls #3 and #4. Live recount: `origin/main` `5f156837` is 10 commits ahead of `upstream/main` and 3 commits behind. Parent main is still `288c2fc3`. This docs phase does not sync the parent update.
 
 ## 4. Work orders (current)
 ID format rtlsdrscanner-Wn. Priority P1-P5 ([STANDARDS_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/c69be6912e470a33978d25fee8060d2040537685/docs/STANDARDS_SSOT.md#13-work-ordering-standard-mandatory--2026-10-21) section 13). At most one is in progress.

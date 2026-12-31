@@ -84,7 +84,7 @@ MIT License.
 Lifecycle active. Plan, work orders, and pending work: [PLAN.md](PLAN.md).
 
 ## Quickstart
-Documented run `python3 rtl_sdr_freq_scanner.py` failed on 2026-12-31 with `ModuleNotFoundError: No module named 'numpy'`.
+Documented run `python3 rtl_sdr_freq_scanner.py` failed on 2026-12-31 with `ModuleNotFoundError: No module named 'numpy'`. `requirements.txt` lists `matplotlib.pyplot` and `rtlsdr`. `pip index versions` found no matching distribution for those two names. Parent `requirements.txt` lists `matplotlib` and `pyrtlsdr`. This docs pull does not edit `requirements.txt`.
 
 ```bash
 git clone git@github.com:centexmsp/rtlsdrscanner.git ~/rtlsdrscanner
@@ -131,7 +131,7 @@ MIT. See [LICENSE](LICENSE). GitHub license is MIT License.
 in81 (owner).
 
 ## Docs-lint checklist
-- [ ] Purpose line, status, and quickstart (documented scanner run failed on 2026-12-31 because numpy is absent)
+- [ ] Purpose line, status, and quickstart (documented scanner run failed on 2026-12-31 because numpy is absent; `requirements.txt` still lists `matplotlib.pyplot` and `rtlsdr`)
 - [x] Layout table, config names only, testing, security, contributing
 - [x] Standards and rules block with links
 - [x] PLAN.md exists and is linked

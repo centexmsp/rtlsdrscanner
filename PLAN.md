@@ -36,7 +36,7 @@ A powerful and user-friendly software tool for scanning radio frequencies using 
 - `origin/main` is 5 commits ahead of `upstream/main` and 3 commits behind. Parent main is `288c2fc3`. The parent commits include a requirements package-name fix. This docs phase does not sync the parent update.
 - Documented run `python3 rtl_sdr_freq_scanner.py` failed on 2026-12-31 with `ModuleNotFoundError: No module named 'numpy'`. Log: `~/backups/r3/p24-rtls-run.txt`.
 - `python3 -m py_compile rtl_sdr_freq_scanner.py` succeeded on 2026-12-31 with exit 0. Log: `~/backups/r3/p24-rtls-compile.txt`.
-- `requirements.txt` lists `numpy`, `matplotlib.pyplot`, `rtlsdr`, and `tqdm`. `matplotlib.pyplot` is not a pip package name.
+- `requirements.txt` lists `numpy`, `matplotlib.pyplot`, `rtlsdr`, and `tqdm`. `pip index versions matplotlib.pyplot` and `pip index versions rtlsdr` both printed `No matching distribution found`. Parent `requirements.txt` lists `numpy`, `matplotlib`, `pyrtlsdr`, and `tqdm`. The scanner imports `matplotlib.pyplot` and `rtlsdr`. This docs phase does not edit `requirements.txt`.
 - LICENSE is MIT. GitHub license is MIT License.
 - RF use stays RX-only. This docs phase does not transmit.
 - Hub checkout `~/repository-restructuring` has no `rtlsdrscanner` submodule path.

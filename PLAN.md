@@ -48,6 +48,10 @@ A powerful and user-friendly software tool for scanning radio frequencies using 
 - 2026-12-31 8:50 AM CT: the Open PRs bullet that called the PLAN.md and README pull the current docs update is retained history. Pulls #3 and #4 merged. This STEP DOCS pull is the current docs update.
 - 2026-12-31 8:50 AM CT: documented scanner run failure is recorded. rtlsdrscanner-W3 is done.
 - 2026-12-31 8:50 AM CT: the earlier fork-divergence line that named 5 commits ahead and 3 commits behind is retained history from before pulls #3 and #4. Live recount: `origin/main` `5f156837` is 10 commits ahead of `upstream/main` and 3 commits behind. Parent main is still `288c2fc3`. This docs phase does not sync the parent update.
+- 2026-12-31 9:09 AM CT: pull #5 merged at `3cf019cb`. STEP DOCS recorded pulls #3 and #4. Checkout `~/rtlsdrscanner` equals GitHub main. consolidation phase 24: merged #5; removed none; worktrees left: none.
+- 2026-12-31 9:09 AM CT: the earlier STEP DOCS line that called pull #5 the current docs update is retained history. Latest merged pull is #5 at `3cf019cb`. This follow-up pull records that merge.
+- 2026-12-31 9:09 AM CT: the earlier fork-divergence line that named 10 commits ahead at `5f156837` is retained history. Live recount: `origin/main` `3cf019cb` is 13 commits ahead of `upstream/main` and 3 commits behind. Parent main is still `288c2fc3`. This docs phase does not sync the parent update.
+- 2026-12-31 9:09 AM CT: the earlier GitHub-read line that named #4 as the latest merged pull is retained history. Latest merged pull is #5 at `3cf019cb`.
 
 ## 4. Work orders (current)
 ID format rtlsdrscanner-Wn. Priority P1-P5 ([STANDARDS_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/c69be6912e470a33978d25fee8060d2040537685/docs/STANDARDS_SSOT.md#13-work-ordering-standard-mandatory--2026-10-21) section 13). At most one is in progress.
@@ -101,5 +105,6 @@ Current pending work after pulls #3 and #4:
 ## 8. Change log of this plan
 - 2026-12-31: created from live repository facts in branch `r3/m5/docs-p24-rtlsdrscanner-plan`.
 - 2026-12-31 8:50 AM CT: STEP DOCS records pulls #3 and #4.
+- 2026-12-31 9:09 AM CT: follow-up records pull #5.
 
 Consolidation links: [STANDARDS_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/c69be6912e470a33978d25fee8060d2040537685/docs/STANDARDS_SSOT.md) (L1), [REPO_HOME_ONE_CHECKOUT_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/c69be6912e470a33978d25fee8060d2040537685/docs/REPO_HOME_ONE_CHECKOUT_SSOT.md) (L3), [cos-workqueue RULES.md](https://github.com/centexmsp/cos-workqueue/blob/b2ac6404798800fd9662c6a07e37a0f1f8e8f873/RULES.md) (L4), catalog row [CENTEXMSP_GITHUB_ACCOUNT_REPO_CATALOG_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/c69be6912e470a33978d25fee8060d2040537685/docs/CENTEXMSP_GITHUB_ACCOUNT_REPO_CATALOG_SSOT.md#3-full-roster) section 3, row `rtlsdrscanner`.

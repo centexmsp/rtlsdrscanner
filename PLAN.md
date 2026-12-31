@@ -40,6 +40,14 @@ A powerful and user-friendly software tool for scanning radio frequencies using 
 - LICENSE is MIT. GitHub license is MIT License.
 - RF use stays RX-only. This docs phase does not transmit.
 - Hub checkout `~/repository-restructuring` has no `rtlsdrscanner` submodule path.
+- 2026-12-31 8:43 AM CT: pull #3 merged at `a0c274ef`. PLAN.md and the README standard sections are on main. Checkout `~/rtlsdrscanner` equals GitHub main. rtlsdrscanner-W2 is done. consolidation phase 24: merged #3; removed none; worktrees left: none.
+- 2026-12-31 8:43 AM CT: r3_prep printed STOP because untracked `.cursor/hooks/logs/policy-events.jsonl` dirtied the tree.
+- 2026-12-31 8:50 AM CT: pull #4 merged at `5f156837`. `.cursor/hooks/.gitignore` ignores `logs/`. The hook log stays on disk. Checkout `~/rtlsdrscanner` equals GitHub main.
+- 2026-12-31 8:50 AM CT: this STEP DOCS pull request records pulls #3 and #4. The earlier line that calls the PLAN.md and README pull current is retained history.
+- 2026-12-31 8:50 AM CT: the GitHub-read bullet that named #2 as the latest merged pull is retained history. Latest merged pull is #4 at `5f156837`.
+- 2026-12-31 8:50 AM CT: the Open PRs bullet that called the PLAN.md and README pull the current docs update is retained history. Pulls #3 and #4 merged. This STEP DOCS pull is the current docs update.
+- 2026-12-31 8:50 AM CT: documented scanner run failure is recorded. rtlsdrscanner-W3 is done.
+- 2026-12-31 8:50 AM CT: the earlier fork-divergence line that named 5 commits ahead and 3 commits behind is retained history from before pulls #3 and #4. Live recount: `origin/main` `5f156837` is 10 commits ahead of `upstream/main` and 3 commits behind. Parent main is still `288c2fc3`. This docs phase does not sync the parent update.
 
 ## 4. Work orders (current)
 ID format rtlsdrscanner-Wn. Priority P1-P5 ([STANDARDS_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/c69be6912e470a33978d25fee8060d2040537685/docs/STANDARDS_SSOT.md#13-work-ordering-standard-mandatory--2026-10-21) section 13). At most one is in progress.
@@ -50,12 +58,30 @@ ID format rtlsdrscanner-Wn. Priority P1-P5 ([STANDARDS_SSOT.md](https://github.c
 | rtlsdrscanner-W1 | P1 | Keep survivor checkout ~/rtlsdrscanner, current on main | queued | git status clean on main, 0 stashes, 0 commits off remote, no other checkout of this repo on disk | none | rtlsdrscanner-W2 |
 | rtlsdrscanner-W3 | P3 | Record a passing documented scanner run, or keep the missing-numpy failure | queued | documented `python3 rtl_sdr_freq_scanner.py` result is recorded | none | rtlsdrscanner-W2 |
 
+The first work-order table in this section is retained history from the PLAN.md pull. The current work order is the later table in this section.
+
+Current work order after pulls #3 and #4:
+
+| ID | Priority | Title | State (queued / in progress / review / done) | Acceptance (testable) | Branch / PR | Blocked on |
+|---|---|---|---|---|---|---|
+| rtlsdrscanner-W2 | P2 | Add PLAN.md (this file) and bring README to the 2026 template | done | PLAN.md and the README standard sections are on main `a0c274ef` | merged #3 | none |
+| rtlsdrscanner-W1 | P1 | Keep survivor checkout ~/rtlsdrscanner, current on main | queued | git status clean on main, 0 stashes, 0 commits off remote, no other checkout of this repo on disk | none | none |
+| rtlsdrscanner-W3 | P3 | Record a passing documented scanner run, or keep the missing-numpy failure | done | documented `python3 rtl_sdr_freq_scanner.py` result is recorded | none | none |
+
 ## 5. Pending work (queue, ordered)
 | Pos | ID | Priority | Title | Why now / depends on |
 |---|---|---|---|---|
 | 1 | rtlsdrscanner-W2 | P2 | Add PLAN.md (this file) and bring README to the 2026 template | this pull request |
 | 2 | rtlsdrscanner-W3 | P3 | Record a passing documented scanner run, or keep the missing-numpy failure | rtlsdrscanner-W2 |
 | 3 | rtlsdrscanner-W1 | P1 | Keep survivor checkout ~/rtlsdrscanner, current on main | rtlsdrscanner-W2 |
+
+The first pending-work table in this section is retained history from the PLAN.md pull. The current pending work is the later table in this section.
+
+Current pending work after pulls #3 and #4:
+
+| Pos | ID | Priority | Title | Why now / depends on |
+|---|---|---|---|---|
+| 1 | rtlsdrscanner-W1 | P1 | Keep survivor checkout ~/rtlsdrscanner, current on main | none |
 
 ## 6. Decisions and risks
 - Parallel lanes are retired (one checkout, one task at a time).
@@ -74,5 +100,6 @@ ID format rtlsdrscanner-Wn. Priority P1-P5 ([STANDARDS_SSOT.md](https://github.c
 
 ## 8. Change log of this plan
 - 2026-12-31: created from live repository facts in branch `r3/m5/docs-p24-rtlsdrscanner-plan`.
+- 2026-12-31 8:50 AM CT: STEP DOCS records pulls #3 and #4.
 
 Consolidation links: [STANDARDS_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/c69be6912e470a33978d25fee8060d2040537685/docs/STANDARDS_SSOT.md) (L1), [REPO_HOME_ONE_CHECKOUT_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/c69be6912e470a33978d25fee8060d2040537685/docs/REPO_HOME_ONE_CHECKOUT_SSOT.md) (L3), [cos-workqueue RULES.md](https://github.com/centexmsp/cos-workqueue/blob/b2ac6404798800fd9662c6a07e37a0f1f8e8f873/RULES.md) (L4), catalog row [CENTEXMSP_GITHUB_ACCOUNT_REPO_CATALOG_SSOT.md](https://github.com/centexmsp/repository-restructuring/blob/c69be6912e470a33978d25fee8060d2040537685/docs/CENTEXMSP_GITHUB_ACCOUNT_REPO_CATALOG_SSOT.md#3-full-roster) section 3, row `rtlsdrscanner`.
